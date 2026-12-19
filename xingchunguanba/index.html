@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性春馆_性春馆官网首页_成人用品品牌与资讯</title>
+<meta name="description" content="性春馆品牌官方网站，汇集成人用品精选、健康资讯与私密生活方式解读，提供安全可靠的选购指引与贴心私密服务。">
+<meta name="keywords" content="性春馆,性春馆官网,成人用品,私密生活,成人健康">
+<link rel="canonical" href="https://www.xingchunguan.example/">
+<meta property="og:title" content="性春馆_性春馆官网首页_成人用品品牌与资讯">
+<meta property="og:description" content="性春馆品牌官方网站，成人用品精选与私密生活方式解读。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7a2f6b;
+  --brand-2:#b8599c;
+  --brand-soft:#f3e6f0;
+  --ink:#231a26;
+  --ink-2:#4a3f4e;
+  --line:#e6dce6;
+  --bg:#fbf8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,20,55,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.15rem,1rem + .8vw,1.5rem);
+  font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--brand-2)}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-weight:700;font-size:.9rem;
+  padding:.4rem .8rem;border-radius:10px;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;
+    flex-direction:column;gap:.1rem;
+    margin:.6rem 0 0;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .nav-links a{padding:.6rem .8rem}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(184,89,156,.22),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(122,47,107,.16),transparent 60%),
+    linear-gradient(180deg,#fdf8fc,#f6eef7);
+  padding:clamp(2.6rem,5vw,4.6rem) 0 clamp(2.2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);
+  line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;
+  color:var(--brand-2);text-transform:uppercase;margin:0 0 .5rem;
+}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,.95rem + .3vw,1.12rem);max-width:44ch}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,background-color .2s ease,box-shadow .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(122,47,107,.28)}
+.btn-primary:hover{background:#652457;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;list-style:none;padding:0}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .8rem;text-align:center}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand)}
+.hero-stats span{font-size:.78rem;color:var(--ink-2)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+
+/* sections */
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,1.1rem + 1.3vw,2.05rem);margin:.2rem 0 .5rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag-chip{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-2);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+  border-color:rgba(184,89,156,.45);
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.04)}
+.meta{font-size:.78rem;color:#7a6d7e;letter-spacing:.02em}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.4rem}
+
+/* like / fav buttons */
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.82rem;font-weight:700;padding:.35rem .7rem;border-radius:999px;cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fde8f2;border-color:#e28fbf;color:#a02a72}
+.icon-btn.faved{background:#fff2d9;border-color:#e8b95c;color:#8a5a10}
+.pop{animation:pop .28s ease}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.18)}100%{transform:scale(1)}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input, .filter-bar select{
+  font:inherit;font-size:.92rem;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:0;
+}
+.filter-bar input{flex:1 1 240px;max-width:420px}
+.filter-bar input:focus, .filter-bar select:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.empty{color:var(--ink-2);padding:1rem 0;font-size:.95rem}
+
+/* list / steps */
+.step-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.step-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.step-list{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:14px;padding:1rem 1.1rem}
+.step b{display:block;color:var(--brand);margin-bottom:.2rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.split img{border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin:.35rem 0}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.q-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.q-btn{
+  width:100%;text-align:left;font:inherit;font-weight:700;color:var(--ink);
+  background:none;border:0;padding:1rem 1.1rem;cursor:pointer;display:flex;gap:.8rem;align-items:center;
+}
+.q-btn:hover{background:var(--brand-soft)}
+.q-btn .plus{margin-left:auto;color:var(--brand);font-weight:800;transition:transform .22s ease}
+.q-btn[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.q-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.q-panel .inner{padding:0 1.1rem 1.1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#652457,#a84a8c);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,1.05rem + 1.2vw,1.9rem)}
+.cta-band p{margin:0;opacity:.92;max-width:56ch}
+.cta-band .btn{background:#fff;color:#652457}
+.cta-band .btn:hover{background:#fdeaf5}
+.cta-band .btn.alt{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.cta-band .btn.alt:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+.site-footer{background:#2a1a2b;color:#e3d7e4;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:clamp(1rem,3vw,2rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+.site-footer h3{font-size:.95rem;color:#fff;margin:0 0 .7rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#e3d7e4}
+.site-footer a:hover{color:#fff}
+.foot-note{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;color:#bda9bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:#2a1a2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="性春馆 首页">性春<span>馆</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#brand" class="active">品牌</a></li>
+        <li><a href="#products">精选商品</a></li>
+        <li><a href="#news">资讯解读</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">XINGCHUNGUAN BRAND</p>
+        <h1>性春馆，<em>把私密生活</em>交给专业与安心</h1>
+        <p class="lead">性春馆专注于成人用品与私密生活用品领域，从材质安全、清洁养护到使用体验与沟通建议，用清晰的说明和可靠的选品，帮助每一位用户从容了解自己的身体与需求。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">浏览精选商品</a>
+          <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>12</b><span>年行业积累</span></li>
+          <li><b>68</b><span>合作品牌</span></li>
+          <li><b>99%</b><span>隐私包装</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.pexels.com/photos/4239013/pexels-photo-4239013.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="性春馆品牌陈列空间，柔和的紫色灯光下摆放着成人护理用品与私密生活用品" loading="eager" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">品牌介绍</span>
+        <h2 id="brand-title">性春馆是一个怎样的品牌</h2>
+        <p>性春馆成立于二〇一四年，是一家以成人用品、私密护理用品为核心品类的品牌。我们希望让这个曾经需要遮掩的话题，拥有更规范、更体面的表达方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/3735641/pexels-photo-3735641.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆选品团队在灯光下检查成人用品的材质与包装细节" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>严谨的选品流程</h3>
+            <p>每一件进入性春馆的商品，都要经过资质核验、材质成分比对、样品实测与用户试用四道环节，杜绝来路不明的货源。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/6164014/pexels-photo-6164014.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆私密包装箱与无标识快递袋，体现隐私发货服务" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>全程隐私保护</h3>
+            <p>下单、仓储、发货三个环节均采用中性包装与无标识面单，客服沟通记录分级加密，只在必要范围内调取。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆顾问为用户讲解私密护理与使用注意事项" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>可信赖的咨询服务</h3>
+            <p>性春馆设有专职顾问团队，围绕尺寸适配、材质选择、清洁养护与使用禁忌，提供不说教、不评判的客观解答。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">精选商品</span>
+        <h2 id="products-title">性春馆值得关注的主打品类</h2>
+        <p>从材质安全性、结构设计与日常清洁难度出发，性春馆把商品拆解成可判断的维度，方便你按实际需求筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索品类，例如：硅胶、润滑、情侣" aria-label="搜索商品品类">
+        <select id="catFilter" aria-label="按类别筛选">
+          <option value="all">全部类别</option>
+          <option value="护理">私密护理</option>
+          <option value="情趣">情趣配件</option>
+          <option value="情侣">情侣用品</option>
+          <option value="清洁">清洁养护</option>
+        </select>
+        <span class="meta" id="resultCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card" data-cat="情趣" data-key="硅胶 材质 触感 描述">
+          <div class="card-media"><img src="https://images.pexels.com/photos/5217924/pexels-photo-5217924.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆医用级硅胶材质成人用品，表面细腻光滑并配有收纳袋" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="meta">情趣配件 · 硅胶系列</span>
+            <h3>医用级硅胶静音款</h3>
+            <p>亲肤硅胶表层，手感细腻、回弹稳定，静音结构适合住宅环境使用，附赠独立收纳袋与清洁说明卡。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="126">♡ 喜欢 <span>126</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护理" data-key="私密 护理 温和 清洁 水基">
+          <div class="card-media"><img src="https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆私密护理产品，白色瓶身搭配浅紫色标签摆放在台面上" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="meta">私密护理 · 温和配方</span>
+            <h3>弱酸性护理清洁系列</h3>
+            <p>针对日常护理需求设计的温和配方，泡沫细腻易冲洗，不含刺激性香精，适合敏感肌肤人群长期使用。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="98">♡ 喜欢 <span>98</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情侣" data-key="情侣 水基 润滑 亲密">
+          <div class="card-media"><img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆情侣用品礼盒，内含润滑液与香氛蜡烛" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="meta">情侣用品 · 礼盒装</span>
+            <h3>水基润滑与亲密礼盒</h3>
+            <p>水基配方易清洗不残留，可与常见材质兼容。礼盒加入柔光香氛蜡烛，适合作为纪念日的小小仪式感。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="164">♡ 喜欢 <span>164</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="清洁" data-key="清洁 养护 消毒 收纳">
+          <div class="card-media"><img src="https://images.pexels.com/photos/4239146/pexels-photo-4239146.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆清洁养护套装，包含喷雾瓶、软布与密封收纳盒" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="meta">清洁养护 · 套装</span>
+            <h3>日常清洁养护四件套</h3>
+            <p>含专用清洁喷雾、无绒擦拭布、防尘收纳盒与说明手册，帮助延长用品使用寿命，减少材质老化与异味。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="87">♡ 喜欢 <span>87</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情趣" data-key="设计 极简 收纳 配件">
+          <div class="card-media"><img src="https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆极简设计情趣配件，以磁吸盒收纳并附带使用卡片" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="meta">情趣配件 · 极简设计</span>
+            <h3>磁吸收纳款随身配件</h3>
+            <p>外形收敛、便于收纳，磁吸上盖开合顺滑；适合希望低调存放、快速取用的用户，出门携带也不显眼。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="113">♡ 喜欢 <span>113</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情侣" data-key="情侣 沟通 仪式 氛围">
+          <div class="card-media"><img src="https://images.pexels.com/photos/6957050/pexels-photo-6957050.jpeg?auto=compress&cs=tinysrgb&w=800" alt="性春馆情侣沟通主题卡片与柔光氛围灯，用于营造轻松对话氛围" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="meta">情侣用品 · 氛围</span>
+            <h3>亲密沟通主题卡片</h3>
+            <p>以提问卡片搭配柔和氛围灯，让伴侣间关于偏好与边界的交流更轻松，避免尴尬，也更容易表达真实想法。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="142">♡ 喜欢 <span>142</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的品类，换个关键词试试，或查看全部类别。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">资讯解读</span>
+        <h2 id="news-title">性春馆行业观察与近期动态</h2>
+        <p>成人用品与私密生活行业正在经历材料升级与设计转向。性春馆整理了近期值得关注的变化，帮助用户判断趋势、理解产品。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/5910951/pexels-photo-5910951.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="性春馆材质实验室中摆放的硅胶材质样本与检测记录表" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <span class="meta">2026年11月 · 材料趋势</span>
+            <h3>材质透明化，正在成为成人用品行业的新常态</h3>
+            <p>过去用户对材质信息的关注度较低，如今越来越多消费者会主动询问是否为医用级硅胶、是否含邻苯类增塑剂。性春馆在与合作品牌沟通时发现，标注完整成分表与检测报告的产品，复购率明显更高。透明并不只是营销话术，更是降低使用顾虑的方式。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="74">♡ 喜欢 <span>74</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/7363096/pexels-photo-7363096.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="性春馆顾问团队在会议室讨论私密生活咨询服务的流程优化" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <span class="meta">2026年10月 · 品牌动态</span>
+            <h3>性春馆升级咨询服务流程，新增使用禁忌专项说明</h3>
+            <p>针对用户反馈较多的适配与安全顾虑，性春馆重新设计了顾问应答流程，加入使用时长建议、清洁频次提醒与特殊人群提示等模块。顾问回答保持客观描述，不夸大效果，也不代替医疗建议，遇到健康相关疑问会明确提示转诊。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="61">♡ 喜欢 <span>61</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/7757635/pexels-photo-7757635.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="性春馆隐私包装流程中工人在无标识快递袋上完成封装" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <span class="meta">2026年9月 · 服务说明</span>
+            <h3>隐私发货如何做到：从订单到面单的三个环节</h3>
+            <p>隐私不只是外层包装。性春馆的做法是：仓库端使用统一中性外箱，面单内容以日用品代称，出库后不留存可关联个人身份的纸质单据。对用户而言，检视快递外包装是否有品牌露出、面单是否出现敏感字样，是判断隐私保护水平最直接的观察点。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="92">♡ 喜欢 <span>92</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.pexels.com/photos/5711232/pexels-photo-5711232.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="性春馆门店体验区，陈列架按用途分区摆放私密护理产品" loading="lazy" width="1000" height="625"></div>
+          <div class="card-body">
+            <span class="meta">2026年8月 · 用户洞察</span>
+            <h3>线下体验区：让选购这件事变得更自然</h3>
+            <p>线上截图难以还原材质手感，这是成人用品选购中的常见痛点。性春馆开设的体验区按用途分区陈列，用户可以触摸材质样块、对比尺寸模型、查看清洁方式。体验区不设推销话术，仅提供可自取的说明卡，把判断权交还给用户。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-likes="58">♡ 喜欢 <span>58</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <span class="tag-chip">选购指南</span>
+            <h2 id="guide-title">第一次在性春馆选购，可以从这四步开始</h2>
+            <p>不必急着比较参数。先弄清楚自己的需求与顾虑，再对照商品的材质、结构与清洁难度，判断会清晰很多。</p>
+          </div>
+          <ul>
+            <li><strong>明确用途与场景：</strong>日常护理、情侣使用或单独使用，对尺寸、噪音与收纳的要求并不相同。</li>
+            <li><strong>确认材质与相容性：</strong>硅胶、ABS 与不同配方的润滑产品之间需要搭配时，先看说明中的相容提示。</li>
+            <li><strong>评估清洁难易：</strong>结构越复杂越容易残留，选择可拆洗设计能省下很多麻烦。</li>
+            <li><strong>留意隐私与售后：</strong>包装是否中性、退换规则是否清晰，直接影响使用体验。</li>
+          </ul>
+          <p class="meta">以上建议仅供理性选购参考，不替代专业医疗意见。若涉及身体不适或健康状况，请及时就医咨询。</p>
+        </div>
+        <img src="https://images.pexels.com/photos/6011492/pexels-photo-6011492.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="性春馆选购指南示意：桌面摆放材质样块、尺寸模型与说明卡片" loading="lazy" width="1000" height="800">
+      </div>
+
+      <h2 style="font-size:clamp(1.25rem,1.05rem + 1vw,1.7rem);margin:2.4rem 0 1rem">性春馆的四个服务环节</h2>
+      <ol class="step-list">
+        <li class="step"><b>01 · 需求沟通</b><p>说明用途、偏好与顾虑，顾问给出范围建议，不主动推荐更贵的选项。</p></li>
+        <li class="step"><b>02 · 选品确认</b><p>核对材质成分、尺寸参数与清洁说明，确认是否包含收纳配件。</p></li>
+        <li class="step"><b>03 · 隐私发出</b><p>中性包装、无标识面单出库，物流信息仅用于配送用途。</p></li>
+        <li class="step"><b>04 · 使用跟进</b><p>收到后的清洗、养护疑问可继续咨询，使用不当的情况会给出提醒。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">常见问答</span>
+        <h2 id="faq-title">性春馆常见问题解答</h2>
+        <p>下面整理了用户咨询较多的问题，点击标题可以展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">性春馆的发货包装真的能做到完全中性吗？<span class="plus">+</span></button>
+          <div class="q-panel"><div class="inner">外箱使用统一中性纸箱，不印刷品牌名称；面单上以日用品代称填写内容，不出现敏感字样。仓库作业单据在出库后统一销毁，配送环节仅凭订单编号关联。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">硅胶材质与其他材质如何区别判断？<span class="plus">+</span></button>
+          <div class="q-panel"><div class="inner">可参考商品详情中的成分标注，硅胶通常标注为医用级或食品级硅胶，触感柔韧、无明显刺鼻气味。性春馆会提供材质样块供对比，手感与回弹是最直观的区分方式。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">收到商品后建议如何清洁和存放？<span class="plus">+</span></button>
+          <div class="q-panel"><div class="inner">建议使用温水配合专用清洁剂清洗，避免使用含酒精或强碱的清洁用品；彻底晾干后放入防尘收纳盒，避免与其他材质长期贴合存放，以延长使用寿命。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">情侣共同使用时，怎样开始沟通比较自然？<span class="plus">+</span></button>
+          <div class="q-panel"><div class="inner">可以从非敏感话题入手，比如舒适度、节奏与边界偏好，借由卡片类工具降低表达门槛。双方都愿意的情况下再尝试新品类，任何一方不适时都可以随时停止。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">性春馆的客服咨询会问到哪些信息？<span class="plus">+</span></button>
+          <div class="q-panel"><div class="inner">顾问通常只询问用途、材质偏好、尺寸适配与收纳条件等必要信息，不索要与订单无关的个人资料。沟通记录分级保存，用户可申请删除。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">商品是否支持七天无理由退换？<span class="plus">+</span></button>
+          <div class="q-panel"><div class="inner">未拆封且包装完好的商品可按规则申请退换。由于私密属性，已拆封使用的商品不支持无理由退换，具体以商品页说明与客服确认为准。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">想了解更具体的选品建议？</h2>
+          <p>留下你的需求方向，性春馆顾问会在工作时间内回访，围绕材质、尺寸与清洁方式给出客观说明，不做过度推销。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn" id="copyLinkBtn">复制本页链接</button>
+          <a class="btn alt" href="#products">返回精选商品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>性春馆</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem;color:#d7c9d9">成人用品与私密生活用品的品牌官网，专注材质安全、隐私保护与理性选购。</p>
+        <p class="meta" style="color:#bda9bd">工作时间：周一至周六 09:00–20:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌介绍</a></li>
+          <li><a href="#products">精选商品</a></li>
+          <li><a href="#news">资讯解读</a></li>
+          <li><a href="#guide">选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系顾问</a></li>
+          <li><a href="#guide">清洁养护</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#contact">品牌资讯订阅</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#contact">隐私政策说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 性春馆 · 成人用品品牌官网</span>
+      <span>理性选购 · 隐私保护 · 清洁养护</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=900){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 搜索与筛选 */
+  var input=document.getElementById('searchInput');
+  var cat=document.getElementById('catFilter');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var count=document.getElementById('resultCount');
+  var empty=document.getElementById('emptyTip');
+  function filter(){
+    var kw=input.value.trim().toLowerCase();
+    var c=cat.value;
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var okCat=(c==='all'||card.dataset.cat===c);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    count.textContent='共 '+shown+' 个品类';
+    empty.hidden=shown>0;
+  }
+  input.addEventListener('input',filter);
+  cat.addEventListener('change',filter);
+  filter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        span.textContent=base+1;
+        btn.firstChild.nodeValue='♥ 已喜欢 ';
+      }else{
+        span.textContent=base;
+        btn.firstChild.nodeValue='♡ 喜欢 ';
+      }
+      btn.classList.add('pop');
+      setTimeout(function(){btn.classList.remove('pop');},300);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('faved',!on);
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      toast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.q-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      panel.style.maxHeight=open?'0':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop=document.getElementById('toTop');
+  var navAnchors=Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections=navAnchors.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var y=window.scrollY;
+    toTop.classList.toggle('show',y>420);
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.getBoundingClientRect().top<=140)idx=i;
+    });
+    navAnchors.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"性春馆",
+  "alternateName":"XINGCHUNGUAN",
+  "url":"https://www.xingchunguan.example/",
+  "description":"性春馆是专注成人用品与私密生活用品的品牌官方网站，提供精选商品、选购指南与隐私保护服务。",
+  "foundingDate":"2014",
+  "slogan":"把私密生活交给专业与安心",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"性春馆",
+  "url":"https://www.xingchunguan.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xingchunguan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
